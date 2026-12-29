@@ -9,6 +9,8 @@
 #include "datasink.hpp"
 #include "visibility.hpp"
 
+#include <cstdint>
+
 namespace Maike
 	{
 	class PRIVATE FileOut final:public DataSink
