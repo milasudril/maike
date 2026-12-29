@@ -1,7 +1,8 @@
 #ifndef MAIKE_SCHED_EVENT_HPP
-#define MAIEK_SCHED_EVENT_HPP
+#define MAIKE_SCHED_EVENT_HPP
 
 #include <mutex>
+#include <condition_variable>
 
 namespace Maike::Sched
 {
