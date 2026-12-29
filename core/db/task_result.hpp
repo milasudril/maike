@@ -1,5 +1,5 @@
 #ifndef MAIKE_DB_TASKRESULT_HPP
-#define MAIEK_DB_TASKRESULT_HPP
+#define MAIKE_DB_TASKRESULT_HPP
 
 namespace Maike::Db
 {
