@@ -12,6 +12,8 @@
 #include "../stdstream.hpp"
 #include "../dependencybuffer.hpp"
 #include "../fileutils.hpp"
+#include "../errormessage.hpp"
+#include "../variant.hpp"
 
 using namespace Maike;
 
@@ -193,11 +195,12 @@ namespace
 			}
 
 		std::string name_dep_full;
-		std::find_if(paths.first, paths.second, [filename, &name_dep_full](const std::string& str)
+		if(std::find_if(paths.first, paths.second, [filename, &name_dep_full](const std::string& str)
 			{
 			name_dep_full=dircat(str,filename);
 			return FileUtils::exists(name_dep_full.c_str());
-			});
+			}) == paths.second)
+			{ throw ErrorMessage{"Failed to resolve #0;", std::initializer_list<Variant>{filename.c_str()}}; }
 		return name_dep_full;
 		}
 	}
