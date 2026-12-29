@@ -9,6 +9,7 @@
 #include "datasource.hpp"
 #include "visibility.hpp"
 #include <string>
+#include <cstdint>
 
 namespace Maike
 	{
