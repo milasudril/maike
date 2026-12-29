@@ -3,7 +3,7 @@
 //@	,"dependencies_extra":[{"ref":"targetbashinterpreter.o","rel":"implementation"}]
 //@	}
 
-#ifndef MAIKE_TARGETBASHNINTERPRETER_HPP
+#ifndef MAIKE_TARGETBASHINTERPRETER_HPP
 #define MAIKE_TARGETBASHINTERPRETER_HPP
 
 #include "../command.hpp"
